@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} — Guide du Détour</title>
+<link rel="canonical" href="https://guide-du-detour.fr/{{file}}">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+{{fontfaces}}
+:root{--navy:#0F172A;--emerald-d:#15803D;--paper:#FAF8F4;--ink:#1C1917;--ink-2:#57534E;--line:#E7E2D8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Source Sans 3',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:var(--paper)}
+a{color:var(--emerald-d)}
+header{background:var(--navy);padding:14px 20px}
+header .in{max-width:780px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px}
+header a.back{font-family:inherit;font-weight:600;font-size:15px;color:#CBD5E1}
+main{max-width:780px;margin:0 auto;padding:48px 20px 90px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(30px,5vw,40px);line-height:1.15;margin-bottom:6px}
+.upd{color:var(--ink-2);font-size:15px;margin-bottom:32px}
+h2{font-size:21px;margin:34px 0 10px}
+p,li{color:#2b2724}
+p+p{margin-top:10px}
+ul{margin:8px 0 0 22px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 8px}
+th{background:#F2EEE6}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:12px}
+footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font-size:15px;color:var(--ink-2)}
+footer a{margin:0 8px}
+@media(max-width:600px){table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border:0;padding:2px 0}tr{border-bottom:1px solid var(--line);padding:10px 0}td:first-child{font-weight:700}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="/">Guide du Détour</a><a class="back" href="/">← Retour au site</a></div></header>
+<main>
+<h1>{{title}}</h1>
+<p class="upd">Dernière mise à jour : 2 décembre 2026</p>
+{{body}}
+</main>
+<footer><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgu.html">CGU</a><a href="mailto:andrey@guide-du-detour.fr">Contact</a></footer>
+</body>
+</html>

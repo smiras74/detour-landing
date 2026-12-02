@@ -2,119 +2,76 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mentions Légales — Guide du Détour</title>
-<meta name="robots" content="noindex">
-<link rel="icon" type="image/jpeg" href="IMG_0289.jpeg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales — Guide du Détour</title>
+<link rel="canonical" href="https://guide-du-detour.fr/mentions-legales.html">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-:root {
-  --forest-dark: #0F172A;
-  --emerald: #4ADE80;
-  --warm-white: #FAF9F6;
-  --ink: #1C1917;
-  --ink-soft: #44403C;
-  --stone: #8B8680;
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'Source Sans 3', system-ui, sans-serif;
-}
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: var(--font-body); color: var(--ink); background: var(--warm-white); line-height: 1.7; }
-a { color: var(--emerald); text-decoration: none; }
-a:hover { text-decoration: underline; }
-
-.legal-nav {
-  background: var(--forest-dark); padding: 16px 32px;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.legal-nav a { color: #fff; font-weight: 600; font-family: var(--font-display); }
-.legal-nav .back { color: rgba(255,255,255,0.6); font-family: var(--font-body); font-size: 0.9rem; }
-.legal-nav .back:hover { color: #fff; }
-
-.legal-content {
-  max-width: 760px; margin: 0 auto; padding: 60px 24px 100px;
-}
-.legal-content h1 {
-  font-family: var(--font-display); font-size: 2.2rem; font-weight: 700;
-  margin-bottom: 8px; color: var(--ink);
-}
-.legal-content .updated {
-  font-size: 0.85rem; color: var(--stone); margin-bottom: 40px;
-}
-.legal-content h2 {
-  font-family: var(--font-display); font-size: 1.3rem; font-weight: 700;
-  margin-top: 40px; margin-bottom: 12px; color: var(--ink);
-}
-.legal-content p, .legal-content li {
-  font-size: 1rem; color: var(--ink-soft); margin-bottom: 12px;
-}
-.legal-content ul { padding-left: 24px; margin-bottom: 16px; }
-.legal-content li { list-style: disc; }
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/playfair-display-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/playfair-display-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/playfair-display-cyrillic-600-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-sans-3-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-sans-3-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-sans-3-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-sans-3-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-sans-3-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-sans-3-cyrillic-600-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/source-sans-3-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/source-sans-3-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/source-sans-3-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{--navy:#0F172A;--emerald-d:#15803D;--paper:#FAF8F4;--ink:#1C1917;--ink-2:#57534E;--line:#E7E2D8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Source Sans 3',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:var(--paper)}
+a{color:var(--emerald-d)}
+header{background:var(--navy);padding:14px 20px}
+header .in{max-width:780px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px}
+header a.back{font-family:inherit;font-weight:600;font-size:15px;color:#CBD5E1}
+main{max-width:780px;margin:0 auto;padding:48px 20px 90px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(30px,5vw,40px);line-height:1.15;margin-bottom:6px}
+.upd{color:var(--ink-2);font-size:15px;margin-bottom:32px}
+h2{font-size:21px;margin:34px 0 10px}
+p,li{color:#2b2724}
+p+p{margin-top:10px}
+ul{margin:8px 0 0 22px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 8px}
+th{background:#F2EEE6}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:12px}
+footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font-size:15px;color:var(--ink-2)}
+footer a{margin:0 8px}
+@media(max-width:600px){table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border:0;padding:2px 0}tr{border-bottom:1px solid var(--line);padding:10px 0}td:first-child{font-weight:700}}
 </style>
 </head>
 <body>
+<header><div class="in"><a href="/">Guide du Détour</a><a class="back" href="/">← Retour au site</a></div></header>
+<main>
+<h1>Mentions légales</h1>
+<p class="upd">Dernière mise à jour : 2 décembre 2026</p>
+<h2>1. Éditeur du site et de l'application</h2>
+<p>Le site guide-du-detour.fr et l'application Guide du Détour sont édités par :</p>
+<div class="box"><p>Détours Studio — entrepreneur individuel<br>Andrey Miras<br>E-mail : <a href="mailto:andrey@guide-du-detour.fr">andrey@guide-du-detour.fr</a></p></div>
+<h2>2. Directeur de la publication</h2>
+<p>Andrey Miras — <a href="mailto:andrey@guide-du-detour.fr">andrey@guide-du-detour.fr</a></p>
+<h2>3. Hébergement</h2>
+<p>Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — <a href="https://vercel.com" rel="noopener">vercel.com</a>.</p>
+<p>L'application est distribuée par Apple via l'App Store. Ses services en ligne reposent sur Google Firebase (Google) et Mapbox.</p>
+<h2>4. Propriété intellectuelle</h2>
+<p>Les textes, visuels, logos et le code du site et de l'application sont la propriété de Détours Studio, sauf mention contraire. Toute reproduction sans autorisation écrite préalable est interdite.</p>
+<p>Les données géographiques proviennent notamment d'OpenStreetMap (© contributeurs OpenStreetMap, licence ODbL) et de Wikidata (CC0). Les fonds de carte et le guidage sont fournis par Mapbox. Apple, iPhone, CarPlay et App Store sont des marques d'Apple Inc.</p>
+<h2>5. Données personnelles et cookies</h2>
+<p>Le site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ni de traceur publicitaire. Les polices de caractères sont hébergées sur nos propres serveurs. Pour l'application, consultez notre <a href="/confidentialite.html">politique de confidentialité</a>.</p>
+<h2>6. Liens externes</h2>
+<p>Le site peut renvoyer vers des sites tiers (notamment l'App Store). Détours Studio n'exerce aucun contrôle sur leur contenu.</p>
+<h2>7. Droit applicable</h2>
+<p>Les présentes mentions sont soumises au droit français.</p>
 
-<nav class="legal-nav">
-  <a href="/">Guide du Détour</a>
-  <a href="/" class="back">&larr; Retour au site</a>
-</nav>
-
-<div class="legal-content">
-  <h1>Mentions Légales</h1>
-  <p class="updated">Dernière mise à jour : 15 mars 2025</p>
-
-  <h2>1. Éditeur du site</h2>
-  <p>
-    Le site <strong>guide-du-detour.fr</strong> est édité par :<br>
-    <strong>Détours Studio</strong><br>
-    Entrepreneur individuel<br>
-    Andrey Miras<br>
-    Email : <a href="mailto:andrey@guide-du-detour.fr">andrey@guide-du-detour.fr</a>
-  </p>
-
-  <h2>2. Directeur de la publication</h2>
-  <p>Andrey Miras — <a href="mailto:andrey@guide-du-detour.fr">andrey@guide-du-detour.fr</a></p>
-
-  <h2>3. Hébergement</h2>
-  <p>
-    Ce site est hébergé par :<br>
-    <strong>GitHub, Inc.</strong><br>
-    88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis<br>
-    Site web : <a href="https://github.com" target="_blank" rel="noopener">github.com</a>
-  </p>
-
-  <h2>4. Propriété intellectuelle</h2>
-  <p>
-    L'ensemble du contenu de ce site (textes, images, graphismes, logo, icônes, etc.) est la propriété exclusive de Détours Studio, sauf mention contraire. Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site est interdite sans autorisation écrite préalable.
-  </p>
-
-  <h2>5. Données personnelles</h2>
-  <p>
-    Les données personnelles collectées sur ce site sont traitées conformément au Règlement Général sur la Protection des Données (RGPD). Pour plus d'informations, consultez notre <a href="confidentialite.html">Politique de Confidentialité</a>.
-  </p>
-
-  <h2>6. Cookies</h2>
-  <p>
-    Ce site utilise uniquement des cookies techniques essentiels au fonctionnement du service (Firebase). Aucun cookie publicitaire ou de tracking n'est utilisé.
-  </p>
-
-  <h2>7. Liens hypertextes</h2>
-  <p>
-    Le site peut contenir des liens vers des sites externes. Détours Studio n'exerce aucun contrôle sur le contenu de ces sites et décline toute responsabilité quant à leur contenu.
-  </p>
-
-  <h2>8. Limitation de responsabilité</h2>
-  <p>
-    Les informations présentes sur ce site sont fournies à titre indicatif. Détours Studio ne saurait être tenu responsable des erreurs, d'une absence de disponibilité des informations ou de la présence de virus sur le site.
-  </p>
-
-  <h2>9. Droit applicable</h2>
-  <p>
-    Les présentes mentions légales sont soumises au droit français. En cas de litige, les tribunaux français seront seuls compétents.
-  </p>
-</div>
-
+</main>
+<footer><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgu.html">CGU</a><a href="mailto:andrey@guide-du-detour.fr">Contact</a></footer>
 </body>
 </html>
